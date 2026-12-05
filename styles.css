@@ -2,3 +2,61 @@
 @media(max-width:850px){.wrap{width:min(100% - 42px,700px)}.hero{min-height:540px;padding:75px 0}.hero-stamp{width:115px;height:115px;top:85px;right:0;opacity:.45}.stamp-ring{width:92px;height:92px;font-size:7px}.hero h1{font-size:clamp(42px,8vw,64px);max-width:680px}.hero-bottom{gap:35px;align-items:flex-start;flex-direction:column}.hero-intro{max-width:570px}.section-head{gap:30px}.system-layout{grid-template-columns:1fr}.system-map{min-height:570px}.system-detail{border-left:0;border-top:1px solid var(--line);min-height:390px}.detail-evidence{margin-top:25px}.feature-content{gap:30px}.project-grid{grid-template-columns:repeat(2,1fr)}.method-wrap{gap:45px}.about-section{gap:45px}}
 @media(max-width:600px){.wrap{width:calc(100% - 36px)}.site-header{height:70px}.site-header nav{gap:15px}.site-header nav a{font-size:10px}.site-header nav a:nth-child(1),.site-header nav a:nth-child(3){display:none}.wordmark{font-size:9px}.mark{width:27px;height:27px}.hero{min-height:560px;padding:75px 0 70px}.hero-stamp{top:45px;right:0;width:83px;height:83px}.stamp-ring{width:65px;height:65px;font-size:5px;gap:1px}.stamp-ring b{font-size:9px}.hero h1{font-size:clamp(39px,11vw,55px);margin:23px 0 25px}.hero-intro{font-size:15px}.hero-aside{gap:13px}.section-head{display:block;margin-bottom:32px}.section-head h2{font-size:43px}.section-note{margin-top:20px;font-size:13px}.system-section{padding:70px 0}.system-topline{padding:0 13px}.system-topline .mono{font-size:7px}.system-map{min-height:500px;padding:23px 8px}.objective{width:220px;padding:12px;margin-bottom:30px}.you{width:260px;margin-bottom:110px;padding:14px}.you strong{font-size:20px}.discipline-row{top:330px;left:2%;width:96%;gap:4px}.discipline{min-height:88px;padding:8px 4px}.discipline strong{font-size:9px}.discipline small{font-size:8px}.discipline .node-kicker{font-size:7px}.stakeholders{bottom:19px;width:220px;padding:11px}.connectors{opacity:.85}.system-detail{padding:25px 21px}.system-detail h3{font-size:24px}.system-foot{gap:8px;font-size:7px}.system-foot i{width:12px}.work-section{padding:75px 0}.feature-card{padding:22px 19px 18px}.feature-content{grid-template-columns:1fr;gap:30px;padding:30px 0 25px}.feature-content h3{font-size:32px}.evolution{padding-left:17px}.feature-footer{gap:12px;font-size:7px}.project-grid{grid-template-columns:1fr}.project-card{min-height:260px;padding:21px}.method-section{padding:75px 0}.method-wrap{grid-template-columns:1fr;gap:35px}.method-wrap h2{font-size:48px}.method-item{grid-template-columns:90px 1fr;gap:12px;padding:20px 0}.method-item h3{font-size:16px}.about-section{grid-template-columns:1fr;gap:28px;padding:75px 0}.about-label .mono{margin-top:14px}.about-copy h2{font-size:39px}.about-copy p{font-size:13px}.contact-section{padding:70px 0}.contact-wrap h2{font-size:58px}.contact-bottom{align-items:flex-start;flex-direction:column;gap:25px}.contact-bottom p{font-size:12px}.site-footer{height:auto;min-height:90px;gap:15px;flex-wrap:wrap;padding-block:20px}.site-footer>.mono{display:none}.back-top{margin-left:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Consistent link typography and treatment */
+.site-header nav a,
+.text-link,
+.arrow-link,
+.detail-evidence a,
+.evo-step a,
+.project-links a,
+.back-top {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: 0;
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+.site-header nav a,
+.text-link,
+.detail-evidence a,
+.evo-step a,
+.project-links a,
+.back-top {
+  transition: color .2s, text-decoration-color .2s;
+}
+.site-header nav a:hover,
+.text-link:hover,
+.detail-evidence a:hover,
+.evo-step a:hover,
+.project-links a:hover,
+.back-top:hover {
+  text-decoration: underline;
+}
+.site-header .nav-contact {
+  padding-bottom: 5px;
+}
+.arrow-link {
+  gap: 0;
+  padding-bottom: 7px;
+}
+.evo-step a {
+  display: inline-block;
+  color: #b6cbb8;
+  margin-top: 2px;
+}
+.project-links a:first-child,
+.project-links a:last-child {
+  font-size: 12px;
+}
+.detail-evidence a {
+  font-size: 12px;
+}
+.back-top {
+  font-size: 12px;
+}
+@media(max-width:600px) {
+  .site-header nav a { font-size: 11px; }
+}
