@@ -16,3 +16,13 @@ document.querySelectorAll('[data-node]').forEach(b=>b.addEventListener('click',(
 document.querySelector('#prev-node').addEventListener('click',()=>render(order[(order.indexOf(active)-1+order.length)%order.length]));
 document.querySelector('#next-node').addEventListener('click',()=>render(order[(order.indexOf(active)+1)%order.length]));
 render('you');
+
+// Contact address is assembled at click time rather than exposed as plain text in the page.
+const contactAddress = [103,97,118,105,110,46,122,105,110,103,115,104,101,105,109,64,103,109,97,105,108,46,99,111,109]
+  .map(code => String.fromCharCode(code)).join('');
+document.querySelectorAll('[data-contact]').forEach(link => {
+  link.addEventListener('click', event => {
+    event.preventDefault();
+    window.location.href = 'mailto:' + contactAddress;
+  });
+});
