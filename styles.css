@@ -60,3 +60,26 @@
 @media(max-width:600px) {
   .site-header nav a { font-size: 11px; }
 }
+
+
+/* Luna watermark: a quiet, fixed layer behind the portfolio content. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: url("assets/luna-watermark.png");
+  background-repeat: no-repeat;
+  background-position: center 44%;
+  background-size: min(92vw, 920px) auto;
+  opacity: .055;
+}
+.site-header, main, .site-footer { position: relative; z-index: 1; }
+@media (max-width: 600px) {
+  body::before {
+    background-position: center 45%;
+    background-size: 112vw auto;
+    opacity: .045;
+  }
+}
