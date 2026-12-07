@@ -73,13 +73,13 @@ body::before {
   background-repeat: no-repeat;
   background-position: center 44%;
   background-size: min(92vw, 920px) auto;
-  opacity: .055;
+  opacity: .13;
 }
 .site-header, main, .site-footer { position: relative; z-index: 1; }
 @media (max-width: 600px) {
   body::before {
     background-position: center 45%;
     background-size: 112vw auto;
-    opacity: .045;
+    opacity: .10;
   }
 }
