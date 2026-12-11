@@ -111,3 +111,6 @@ body::before {
 .career-links a:hover{text-decoration:underline}
 .career-links small{font-size:11px;color:#8a9087}
 @media(max-width:850px){.career-item{grid-template-columns:1fr;gap:10px}}
+
+.contact-actions{display:flex;flex-wrap:wrap;gap:18px 26px;align-items:center}
+.contact-linkedin{font:600 14px var(--sans);color:inherit;text-underline-offset:4px;text-decoration:underline}
