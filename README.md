@@ -22,6 +22,5 @@ Open `index.html` in a browser, or serve this directory with any static file ser
 
 ## Notes
 
-- Project repository links point to the public GitHub repositories listed in the portfolio.
-- Repository maturity is described conservatively. The Epilepsy Journal repository is labeled as an unfinished first iteration; the AI Seizure Event Tracker is presented as a later iteration.
-- Contact links currently point to the public GitHub profile because no public email address was supplied.
+- Project cards are labeled for what they are: concepts, demos, or unfinished prototypes. Atmos, Tallytower, and the dealership demo use simulated or fictional data.
+- Contact links open a mailto link assembled at click time.

@@ -83,3 +83,15 @@ body::before {
     opacity: .10;
   }
 }
+
+/* Track record strip */
+.proof{padding:46px 0 10px}
+.proof-label{margin:0 0 22px}
+.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.proof-grid div{padding:22px 24px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.proof-grid b{display:block;font:600 32px/1.1 var(--display);letter-spacing:-.05em;color:var(--green);margin-bottom:10px}
+.proof-grid span{display:block;font-size:13px;line-height:1.55;color:var(--muted)}
+.status{font:8px var(--mono);letter-spacing:.08em;color:#657065;border:1px solid #b9beb2;padding:4px 7px;text-align:right}
+.project-top{gap:10px;align-items:flex-start}
+@media(max-width:850px){.proof-grid{grid-template-columns:repeat(2,1fr)}.project-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.proof-grid{grid-template-columns:1fr}.proof-grid b{font-size:28px}}
